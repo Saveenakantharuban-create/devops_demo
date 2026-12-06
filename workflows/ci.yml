@@ -3,7 +3,7 @@ name: HTML Website CI
 on:
   push:
     branches:
-      - master*git add .*
+      - master
   pull_request:
     branches:
       - master
